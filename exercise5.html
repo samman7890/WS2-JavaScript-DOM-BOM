@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercise 5 – Random Image</title>
+</head>
+<body>
+  <h1>Exercise 5 – Random Image</h1>
+
+  <p><strong>Random Image Below:</strong></p>
+  <img id="randomImg" width="300" alt="Random image will appear here">
+<button onclick="loadRandomImage()">Load Random Image</button>
+
+  <script>
+    const images = [
+      "http://farm4.staticflickr.com/3691/11268502654_f28f05966c_m.jpg",
+      "http://farm1.staticflickr.com/33/45336904_1aef569b30_n.jpg",
+      "http://farm6.staticflickr.com/5211/5384592886_80a512e2c9.jpg"
+    ];
+ function loadRandomImage() {
+            let randomIndex = Math.floor(Math.random() * images.length);
+            document.getElementById("randomImg").src = images[randomIndex];
+        }
+        loadRandomImage();
+  </script>
+</body>
+</html>

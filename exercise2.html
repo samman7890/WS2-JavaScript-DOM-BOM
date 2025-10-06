@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercise 2 – Repeating Text</title>
+</head>
+<body>
+  <h1>Exercise 2 – Repeating Text</h1>
+  <div id="repeat-output"></div>
+  <script>
+    // Create a function to write text 30 times
+    function repeatingText() {
+      for (let i = 0; i < 30; i++) {
+        document.getElementById("repeat-output").innerHTML += (i + 1) + ". Hello World!<br>";
+      }
+    }
+    repeatingText();
+  </script>
+</body>
+</html>
